@@ -21,6 +21,7 @@ A real-time computer vision application that lets users type on a virtual keyboa
 ## Dataset Used
 
 No custom dataset is required. This project uses Google's pretrained MediaPipe task models:
+
 - `hand_landmarker.task` (21 hand landmarks)
 - `gesture_recognizer.task` (static hand gesture classification)
 
@@ -38,3 +39,4 @@ project_root/
 ├── requirements.txt        # Python dependencies (uses opencv-python-headless)
 ├── README.md               # Project documentation
 └── .gitignore              # Ignored files (e.g., __pycache__, .venv)
+```
