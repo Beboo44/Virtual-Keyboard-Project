@@ -1,0 +1,16 @@
+# Python bytecode & cache
+__pycache__/
+
+
+# Virtual environments
+.venv/
+venv/
+
+# Not upload files
+main.py
+UserInterface.py
+draft.ipynb
+medipipe_processing.ipynb
+
+
+
