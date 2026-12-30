@@ -4,4 +4,3 @@ av
 mediapipe
 opencv-python-headless
 numpy
-opencv-python
